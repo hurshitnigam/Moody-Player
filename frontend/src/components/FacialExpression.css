@@ -14,6 +14,11 @@
     background-color: #2c2c2c;
     color: aliceblue;
     cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.mood-element button:hover {
+    background-color: #1f1f1f;
 }
 
 .user-video-feed {
@@ -21,4 +26,6 @@
     aspect-ratio: 16/9;
     border-radius: 1rem;
     object-fit: cover;
+    border: 1px solid #333;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }

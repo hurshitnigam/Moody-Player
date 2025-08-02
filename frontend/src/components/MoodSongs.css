@@ -1,4 +1,4 @@
-.mood-songs{
+.mood-songs {
     width: 100%;
     padding: 4rem;
     padding-top: 0;
@@ -14,5 +14,34 @@
     display: flex;
     width: 100%;
     justify-content: space-between;
+    align-items: center;
     margin: 0.5rem 0rem;
+    background: #2c2c2c;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+.song .title h3 {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.song .title p {
+    font-size: 0.9rem;
+    color: #bbb;
+    margin: 0;
+}
+
+.play-pause-button button {
+    padding: 0.5rem 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.play-pause-button button:hover {
+    background-color: #0056b3;
 }
